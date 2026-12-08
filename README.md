@@ -1,2 +1,10 @@
 # 50Day-SQL-LeetCode
 This repository is contains 50 SQL Questions of LeetCode.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
+<!---LeetCode Topics End-->
