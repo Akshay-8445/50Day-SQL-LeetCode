@@ -6,6 +6,7 @@ This repository is contains 50 SQL Questions of LeetCode.
 ## Database
 |  |
 | ------- |
+| [0197-rising-temperature](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/1068-product-sales-analysis-i) |
