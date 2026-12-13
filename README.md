@@ -6,6 +6,7 @@ This repository is contains 50 SQL Questions of LeetCode.
 ## Database
 |  |
 | ------- |
+| [0196-delete-duplicate-emails](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/0584-find-customer-referee) |
