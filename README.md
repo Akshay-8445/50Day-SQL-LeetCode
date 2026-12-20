@@ -46,4 +46,16 @@ This repository is contains 50 SQL Questions of LeetCode.
 | [1934-confirmation-rate](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Array
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
