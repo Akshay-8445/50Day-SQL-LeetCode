@@ -53,4 +53,16 @@ This repository is contains 50 SQL Questions of LeetCode.
 | [1934-confirmation-rate](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Hash Table
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2262-total-appeal-of-a-string) |
+## String
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2262-total-appeal-of-a-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Akshay-8445/50Day-SQL-LeetCode/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
